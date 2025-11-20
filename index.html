@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Async/Await Fetch Simulation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card" role="region" aria-labelledby="title">
+        <h1 id="title">Async/Await Demo</h1>
+        <p class="subtitle">
+          Simulates fetching data with a 2-second delay using <code>setTimeout</code> and
+          handles success and errors via <code>try...catch</code>.
+        </p>
+
+        <div class="controls">
+          <label class="checkbox">
+            <input type="checkbox" id="failToggle" />
+            <span>Simulate error</span>
+          </label>
+          <button id="fetchBtn" class="btn" aria-live="polite">Fetch Data</button>
+        </div>
+
+        <div class="status-row">
+          <div id="loader" class="loader hidden" aria-hidden="true" aria-label="Loading" title="Loading"></div>
+          <div id="status" class="status" aria-live="polite">Ready</div>
+        </div>
+
+        <pre id="output" class="output" aria-live="polite" aria-label="Output"></pre>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
